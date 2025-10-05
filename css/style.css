@@ -1,0 +1,146 @@
+:root {
+  --accent: #0ea5a4;
+  --dark: #0f172a;
+  --muted: #6b7280;
+  --card: #ffffff;
+  --radius: 10px;
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #f0fdfa;
+  color: var(--dark);
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background: white;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo {
+  background: var(--accent);
+  color: white;
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius);
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+}
+
+.nav a {
+  text-decoration: none;
+  color: var(--dark);
+  margin-right: 16px;
+}
+
+.btn {
+  background: var(--accent);
+  color: white;
+  padding: 10px 16px;
+  border: none;
+  border-radius: var(--radius);
+  cursor: pointer;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.hero {
+  background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1200') center/cover;
+  border-radius: var(--radius);
+  padding: 100px 20px;
+  color: white;
+  text-align: center;
+}
+
+.hero-text {
+  background: rgba(0,0,0,0.5);
+  padding: 20px;
+  border-radius: var(--radius);
+  display: inline-block;
+}
+
+.hero input, .hero select {
+  padding: 10px;
+  border-radius: var(--radius);
+  border: none;
+  margin: 5px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.card {
+  background: white;
+  border-radius: var(--radius);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  overflow: hidden;
+  text-align: center;
+}
+
+.card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.card .info {
+  padding: 10px;
+}
+
+.price {
+  color: var(--accent);
+  font-weight: bold;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: white;
+  margin-top: 40px;
+}
+
+/* Modal */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  display: none;
+  place-items: center;
+}
+
+.modal {
+  background: white;
+  padding: 20px;
+  border-radius: var(--radius);
+  width: 300px;
+  text-align: center;
+}
+
+.cancel {
+  background: #9ca3af;
+}
+
+.muted {
+  color: var(--muted);
+  font-size: 0.9em;
+}

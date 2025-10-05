@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Irfan Travel Agency</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="logo">I</div>
+      <div>
+        <h2>Irfan Travel</h2>
+        <p>Explore the world with confidence</p>
+      </div>
+    </div>
+    <nav class="nav">
+      <a href="#">Destinations</a>
+      <a href="#">Packages</a>
+      <button class="btn" id="contactBtn">Contact</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Discover Your Next Getaway</h1>
+        <p>Search and book your dream vacation with our trusted travel experts.</p>
+        <form id="searchForm">
+          <input type="text" id="query" placeholder="Enter destination...">
+          <select id="type">
+            <option value="any">Any Type</option>
+            <option>Relaxation</option>
+            <option>Adventure</option>
+            <option>Cultural</option>
+          </select>
+          <button id="searchBtn" class="btn">Search</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="destinations">
+      <h2>Popular Destinations</h2>
+      <div id="cardsGrid" class="grid"></div>
+    </section>
+  </main>
+
+  <div class="modal-backdrop" id="modalBackdrop">
+    <div class="modal">
+      <h3 id="modalTitle">Book Your Trip</h3>
+      <p id="modalSub" class="muted"></p>
+      <form id="bookingForm">
+        <input type="hidden" id="packageId">
+        <input type="text" id="custName" placeholder="Full Name" required>
+        <input type="email" id="custEmail" placeholder="Email" required>
+        <input type="date" id="custDate" required>
+        <button type="submit" class="btn">Confirm Booking</button>
+        <button type="button" class="btn cancel" id="cancelBooking">Cancel</button>
+      </form>
+    </div>
+  </div>
+
+  <footer>
+    <p>© <span id="year"></span> Irfan Travel. All rights reserved.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
